@@ -2396,10 +2396,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["semver", [\
-      ["npm:7.8.0", {\
-        "packageLocation": "./.yarn/cache/semver-npm-7.8.0-ee5fb7af58-039a8f68a5.zip/node_modules/semver/",\
+      ["npm:7.8.6", {\
+        "packageLocation": "./.yarn/cache/semver-npm-7.8.6-233581c96f-76fd62a781.zip/node_modules/semver/",\
         "packageDependencies": [\
-          ["semver", "npm:7.8.0"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -2434,7 +2434,7 @@ const RAW_RUNTIME_STATE =
           ["@img/sharp-win32-ia32", "npm:0.34.5"],\
           ["@img/sharp-win32-x64", "npm:0.34.5"],\
           ["detect-libc", "npm:2.1.2"],\
-          ["semver", "npm:7.8.0"],\
+          ["semver", "npm:7.8.6"],\
           ["sharp", "npm:0.34.5"]\
         ],\
         "linkType": "HARD"\
